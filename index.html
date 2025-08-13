@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Personal Productivity Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <h2>🚀 My Productivity Dashboard</h2>
+</header>
+<div id="quote">Loading quote...</div>
+
+  <!-- Main Content -->
+  <main>
+    <!-- TASKS SECTION -->
+    <section id="tasks">
+      <h2>Tasks</h2>
+      <input type="text" id="taskInput" placeholder="Add a new task">
+      <button id="addTaskBtn">Add Task</button>
+      <ul id="taskList"></ul>
+    </section>
+
+    <!-- STATISTICS SECTION -->
+    <section id="stats">
+      <h2>Statistics</h2>
+      <div id="statsContent"></div>
+    </section>
+  </main>
+
+  <!-- Script Entry Point -->
+  <script type="module" src="./js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,80 @@
+@import url('https://fonts.googleapis.com/css2?family=Exo+2:wght@400;700&display=swap');
+
+:root {
+  --primary-glow-color: rgba(0, 255, 255, 0.7);
+  --secondary-glow-color: rgba(0, 255, 255, 0.5);
+  --border-color: rgba(0, 255, 255, 0.3);
+  --background-color: #0a0a1a; /* Dark navy blue */
+  --text-color: #e0e0e0;
+  --text-muted-color: #888;
+}
+
+body {
+  font-family: 'Exo 2', sans-serif;
+  margin: 0;
+  padding: 0;
+  background: var(--background-color);
+  color: var(--text-color);
+  background-image: radial-gradient(circle at top left, rgba(0, 255, 255, 0.1), transparent 40%),
+                    radial-gradient(circle at bottom right, rgba(255, 0, 255, 0.1), transparent 40%);
+}
+
+header {
+  background: transparent;
+  color: white;
+  padding: 20px 10px;
+  text-align: center;
+  border-bottom: 1px solid var(--border-color);
+  text-shadow: 0 0 10px var(--primary-glow-color);
+  font-size: 2em;
+  letter-spacing: 2px;
+}
+
+main {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 20px;
+}
+
+section {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px); /* For Safari */
+  padding: 20px;
+  border-radius: 8px;
+  width: 45%;
+  min-width: 300px;
+  box-shadow: 0 0 15px var(--secondary-glow-color);
+  border: 1px solid var(--border-color);
+  transition: box-shadow 0.3s ease-in-out;
+}
+
+section:hover {
+  box-shadow: 0 0 25px var(--primary-glow-color);
+}
+
+button {
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid var(--border-color);
+  color: var(--text-color);
+  padding: 10px;
+  border-radius: 5px;
+  font-family: 'Exo 2', sans-serif;
+  margin-left: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+  text-shadow: 0 0 5px var(--secondary-glow-color);
+}
+
+button:hover {
+  background-color: rgba(0, 255, 255, 0.2);
+  box-shadow: 0 0 10px var(--primary-glow-color);
+}
+
+.completed {
+  text-decoration: line-through;
+  color: var(--text-muted-color);
+  opacity: 0.7;
+}
